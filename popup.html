@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Sprint Work Calculator</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      font-size: 14px;
+      width: 320px;
+      padding: 10px;
+    }
+
+    h2 {
+      font-size: 1.2em;
+      margin-top: 0;
+    }
+
+    #results {
+      margin-top: 10px;
+    }
+
+    .result-item {
+      margin-bottom: 5px;
+    }
+
+    button {
+      background-color: #4CAF50;
+      color: white;
+      border: none;
+      padding: 8px 16px;
+      text-align: center;
+      text-decoration: none;
+      display: inline-block;
+      font-size: 14px;
+      margin-top: 10px;
+      cursor: pointer;
+      border-radius: 4px;
+      width: 100%;
+    }
+
+    button:hover {
+      background-color: #45a049;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+    }
+
+    table, th, td {
+      border: 1px solid #ddd;
+    }
+
+    th, td {
+      padding: 8px;
+      text-align: left;
+    }
+
+    th {
+      background-color: #f2f2f2;
+    }
+  </style>
+</head>
+
+<body>
+  <h2>Sprint Work Calculator</h2>
+  <p>by Hammad Asif</p>
+  <div id="results">
+    <table>
+      <thead>
+        <tr>
+          <th width="80%"></th>
+          <th>Total</th>
+          <th>Days</th>
+          <th>Hours</th>
+        </tr>
+      </thead>
+      <tr>
+        <td>Remaining:</td>
+        <td id="remaining-total">-</td>
+        <td id="remaining-days">-</td>
+        <td id="remaining-remainder">-</td>
+      </tr>
+      <tr>
+        <td><strong>Completed:</strong></td>
+        <td id="completed-total">-</td>
+        <td id="completed-days">-</td>
+        <td id="completed-remainder">-</td>
+      </tr>
+      <tr>
+        <td colspan="4">
+          <button id="getResults">Calculate</button>
+        </td>
+      </tr>
+    </table>
+    <span id="note"></span>
+  </div>
+  <script src="popup.js"></script>
+</body>
+
+</html>
