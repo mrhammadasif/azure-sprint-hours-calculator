@@ -1,7 +1,13 @@
 # Azure DevOps Sprint Hours Calculator
 A Chrome Web Extension to Measure the Completed Work and Remaining Work in Backlog view in Azure DevOps
 
-# Installation
+# Installation (Release)
+
+1. Download the latest release from the [Releases](https://github.com/mrhammadasif/azure-sprint-hours-calculator/releases) page.
+2. Open Chrome and navigate to `chrome://extensions/`
+3. Drag and drop the downloaded `.crx` file into the extensions page.
+
+# Installation (from Source Code)
 1. Clone the repository
 2. Open Chrome and navigate to `chrome://extensions/`
 3. Enable "Developer mode"
